@@ -1,0 +1,13 @@
+services:
+  api:
+    build:
+      context: ./src/Ipl.Store.Api
+    ports:
+      - "8080:8080"
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
