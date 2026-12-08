@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title">
+  <title id="title">Signed IPL photograph</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f1edff"/>
+      <stop offset="1" stop-color="#9b90c5"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="18" fill="url(#bg)"/>
+  <rect x="76" y="28" width="168" height="164" rx="8" fill="#fff" stroke="#d3cdeb" stroke-width="6"/>
+  <rect x="88" y="40" width="144" height="112" rx="4" fill="#30275d"/>
+  <circle cx="160" cy="90" r="34" fill="#f1b95b"/>
+  <path d="M112 151c9-30 28-45 48-45s39 15 48 45z" fill="#6f63a6"/>
+  <circle cx="160" cy="84" r="18" fill="#d49a65"/>
+  <path d="M145 77c7-12 24-12 31 1-8-3-20-2-31-1z" fill="#202040"/>
+  <path d="M104 174c37-8 75-8 112 0" fill="none" stroke="#6b5472" stroke-width="3"/>
+  <text x="160" y="178" text-anchor="middle" font-family="cursive" font-size="19" font-style="italic" fill="#7b2744">Limited Edition</text>
+</svg>
